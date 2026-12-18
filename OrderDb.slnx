@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OrderDb.Api/OrderDb.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrderDb.Tests/OrderDb.Tests.csproj" />
+  </Folder>
+</Solution>
